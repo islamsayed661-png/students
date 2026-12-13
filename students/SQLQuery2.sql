@@ -1,0 +1,8 @@
+﻿DROP TABLE Students;
+
+CREATE TABLE Students (
+    ID INT PRIMARY KEY,
+    Name NVARCHAR(100) NOT NULL,
+    College NVARCHAR(50) NOT NULL,
+    Major NVARCHAR(50) NOT NULL
+);
